@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulwahidahmed948-ctrl.github.io/noor-studio-ae/sitemap.xml

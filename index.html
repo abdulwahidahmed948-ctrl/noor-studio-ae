@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOOR STUDIO — Professional motion design inside After Effects</title>
+  <meta name="description" content="NOOR STUDIO is a free Adobe After Effects extension with 639 editable presets, text motion, glass lower thirds, motion graphics, effects and color presets. A NOOR AI product.">
+  <link rel="icon" href="assets/logo-96.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head" id="top">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="NOOR STUDIO home">
+        <img src="assets/logo-96.png" alt="">
+        <span>NOOR <em>STUDIO</em></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#library">Library</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#install">Install</a>
+        <a href="#docs">Docs</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="head-actions">
+        <a class="btn small gold" href="#download">Download</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="badges">
+            <span class="badge gold">v1.0.0</span>
+            <span class="badge">Windows</span>
+            <span class="badge">After Effects 2021+</span>
+            <span class="badge ok">Free</span>
+          </div>
+          <h1>Professional motion design.<br><span>Inside After Effects.</span></h1>
+          <p class="lead">639 editable presets for transitions, animated text, glass lower thirds, motion graphics, effects and color. Built as a real CEP panel — not a standalone editor.</p>
+          <div class="hero-cta">
+            <a class="btn gold" href="downloads/NOOR-STUDIO-Setup-1.0.0.msi" download>
+              <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+              Download for Windows
+            </a>
+            <a class="btn ghost" href="#library">Explore the library</a>
+          </div>
+          <p class="micro">Free forever. No subscription, activation, watermark or paid feature lock.</p>
+          <div class="qa-note" role="note">
+            <strong>Release QA status</strong>
+            <span>Engine, panel and installer tested outside After Effects. In-app AE verification is still pending because the CEP panel was not launch-tested. An After Effects 2023 process was present, but the panel was not opened or restarted. <a href="docs/Test-Report.md">Read the test report</a>.</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="panel-frame">
+            <div class="panel-bar"><i></i><i></i><i></i><span>NOOR STUDIO · After Effects</span></div>
+            <img src="assets/panel-home.png" alt="NOOR STUDIO panel home screen" width="430" height="900">
+          </div>
+          <div class="float-card float-a"><b>639</b><span>presets</span></div>
+          <div class="float-card float-b"><b>7</b><span>build engines</span></div>
+          <div class="float-card float-c"><b>0</b><span>paid locks</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="strip">
+      <div class="wrap strip-grid">
+        <div><b>639</b><span>presets</span></div>
+        <div><b>76</b><span>library packs</span></div>
+        <div><b>23</b><span>transition categories</span></div>
+        <div><b>12</b><span>glass styles</span></div>
+        <div><b>100%</b><span>free</span></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">About NOOR AI</p>
+          <h2>Independent. Free. Built for the timeline.</h2>
+          <p>NOOR AI builds tools for motion designers who want to stay inside After Effects. NOOR STUDIO is our first After Effects extension: a production panel that generates editable layers instead of locking work inside a separate editor.</p>
+          <p>The extension is a completely independent implementation. It was informed by the feature set of the supplied KADER AE reference package, but no KADER code, artwork, preset JSON or text is redistributed. The original installer remains untouched in the project archive and is not part of any download.</p>
+        </div>
+        <div class="about-panel">
+          <div><b>Product</b><span>NOOR STUDIO 1.0.0</span><small>639 presets · 135 packs · 7 engines</small></div>
+          <div><b>Identity</b><span>NOOR AI</span><small>Approved NOOR STUDIO artwork, used unmodified</small></div>
+          <div><b>Licence</b><span>Freeware</span><small>No subscription, activation, watermark or paid lock</small></div>
+          <div><b>Technology</b><span>Adobe CEP + ExtendScript</span><small>Native layers, effects, keyframes and expressions</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="section" id="overview">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Extension overview</p>
+          <h2>A production panel, not a preset dump.</h2>
+          <p>NOOR STUDIO runs inside After Effects as a CEP extension. Select a layer, choose a preset, adjust the parameters, apply. The result is native layers, native effects, native keyframes and editable expressions.</p>
+        </div>
+        <div class="overview-grid">
+          <div class="overview-card">
+            <img src="assets/panel-transitions.png" alt="Transition browser in the NOOR STUDIO panel" loading="lazy">
+            <div>
+              <h3>Browse and search 639 presets</h3>
+              <p>Category chips, full-text search, favorites and recently used. The library index is local, so filtering is instant and works offline.</p>
+            </div>
+          </div>
+          <div class="overview-card">
+            <img src="assets/panel-glass.png" alt="Glass lower third parameters in the NOOR STUDIO panel" loading="lazy">
+            <div>
+              <h3>Real controls, real parameters</h3>
+              <p>Every glass block, text animation and transition exposes practical controls with sensible ranges. Values are remembered per preset.</p>
+            </div>
+          </div>
+          <div class="overview-card">
+            <img src="assets/panel-tools.png" alt="Composition tools in the NOOR STUDIO panel" loading="lazy">
+            <div>
+              <h3>Composition tools in the same panel</h3>
+              <p>Pre-compose, adjustment layers, controller nulls, cameras, motion blur, standard comp sizes and native-effect diagnostics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section alt" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Eight studios. One panel.</h2>
+          <p>Each area is a dedicated engine in the host script, not a decorative button.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="8" height="14" rx="2"/><rect x="13" y="5" width="8" height="14" rx="2"/><path d="M9 12h6M13 9l3 3-3 3"/></svg></div>
+            <h3>Transition Studio</h3>
+            <p>96 transitions in 23 categories: zoom, smooth, camera, blur, motion, glitch, light, cinematic, distortion, liquid, shape, 3D, glass, glow, film, wipe, RGB, chromatic, creative and modern social.</p>
+            <a href="#library" data-tab="transitions">Browse transitions →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><path d="M5 6h14M12 6v13M8.5 19h7"/></svg></div>
+            <h3>Text Motion Studio</h3>
+            <p>210 title and caption presets with text animators, range selectors, tracking, blur, 3D rotation, neon glow and editable lower thirds.</p>
+            <a href="#library" data-tab="text">Browse text motion →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="9" rx="3"/><path d="M7 8v9M10 11h6"/></svg></div>
+            <h3>Glass Lower Thirds</h3>
+            <p>89 glass presets with a real blurred footage duplicate, track matte, tint, edge reflections, specular highlight and light sweep.</p>
+            <a href="#library" data-tab="glass">Browse glass →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="16" r="5"/><path d="M3 19h6"/></svg></div>
+            <h3>Motion Graphics Studio</h3>
+            <p>174 animated shape, HUD, logo, particle, light, background, card, CTA, carousel, faceless and social compositions.</p>
+            <a href="#library" data-tab="motion">Browse motion graphics →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18 16.5 19 19l2.5 1-2.5 1-1 2.5-1-2.5L14.5 20l2.5-1z"/></svg></div>
+            <h3>Effects Library</h3>
+            <p>46 native effect presets: cinematic blur, glow, light rays, lens, chromatic aberration, grain, VHS, glitch, RGB split, distortion, looks, vignette, leaks and flares.</p>
+            <a href="#library" data-tab="effects">Browse effects →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></div>
+            <h3>Color Studio</h3>
+            <p>12 cinematic looks with shadow and highlight tint, strength and saturation controls. Native Tint and Hue/Saturation.</p>
+            <a href="#library" data-tab="color">Browse color →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><path d="M3 17c4 0 4-10 8-10s4 10 8 10"/><circle cx="3" cy="17" r="1.5"/><circle cx="19" cy="17" r="1.5"/></svg></div>
+            <h3>Animation Assistant</h3>
+            <p>12 one-click animations: fade, pop, rise, slide, scale, rotate, stagger, float, pulse and two easing passes for existing keys.</p>
+            <a href="#library" data-tab="animation">Browse animation →</a>
+          </article>
+          <article class="feature">
+            <div class="ficon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="19" cy="16" r="3"/></svg></div>
+            <h3>Preset Manager</h3>
+            <p>Favorites, recent history, per-preset parameter memory, custom preset import, favorites export and full-text search.</p>
+            <a href="#docs">Read the manual →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KADER PARITY -->
+    <section class="section alt" id="parity">
+      <div class="wrap">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">KADER AE 2.14.0 parity</p>
+            <h2>303 reference components mapped.</h2>
+            <p>We inventoried the complete supplied KADER AE 2.14.0 package: 303 components, 36 categories and 10,633 control instances. NOOR STUDIO covers the visual feature set with independent implementations and states the gaps explicitly.</p>
+          </div>
+          <a class="btn ghost" href="docs/KADER-Feature-Comparison.md">Open the full matrix</a>
+        </div>
+        <div class="hero-stats" style="margin-bottom:18px">
+          <div class="hero-stat"><b>303</b><span>Reference components</span></div>
+          <div class="hero-stat"><b>300</b><span>Implemented equivalents</span></div>
+          <div class="hero-stat"><b>1</b><span>Partial equivalent</span></div>
+          <div class="hero-stat"><b>2</b><span>Documented audio alternatives</span></div>
+        </div>
+        <div class="requirements">
+          <h3>What is covered</h3>
+          <div class="req-grid">
+            <div><b>Text &amp; captions</b><span>31 animated-text styles, 9 caption styles, text on a path, 3D text, pixel, neon, documentary, purple and explainer families.</span></div>
+            <div><b>Glass &amp; cards</b><span>Frost, liquid, fluted, glass icons, glass 3D, cards, stacks, pills, callouts, CTA and cursor.</span></div>
+            <div><b>Scenes &amp; 3D</b><span>Faceless scenes, collage, heritage, notebook, carousel, 3D icons, hooks and trend transitions.</span></div>
+            <div><b>Honest gaps</b><span>Speech-following auto zoom is partial. Original music/SFX are replaced by documented legal sources. No KADER code or assets are redistributed.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section class="section" id="library">
+      <div class="wrap">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">Transitions · Text · Glass · Motion · Effects · Color</p>
+            <h2>Explore the real library.</h2>
+            <p>These cards are rendered from the same <code>library.json</code> that ships inside the extension. Previews are procedural panel previews, not After Effects renders.</p>
+          </div>
+          <div class="lib-search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+            <input id="libSearch" type="search" placeholder="Search 639 presets…" aria-label="Search presets">
+          </div>
+        </div>
+        <div class="tabs" id="libTabs" role="tablist"></div>
+        <div class="lib-meta"><span id="libCount">Loading library…</span><span id="libSub"></span></div>
+        <div class="preset-grid" id="presetGrid"></div>
+        <div class="center"><button class="btn ghost" id="libMore">Load more</button></div>
+        <p class="micro center">Preview images are generated by the panel preview system. Apply presets inside After Effects to see the actual editable result.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section alt" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Interface gallery</p>
+          <h2>See the panel.</h2>
+          <p>Captured from the finished panel running in Chromium at its default 430 px panel width. These are not After Effects screenshots — in-app captures will be added after AE verification.</p>
+        </div>
+        <div class="gallery">
+          <figure><img src="assets/panel-transitions.png" alt="Transitions browser" loading="lazy"><figcaption>Transitions browser with category chips and animated previews.</figcaption></figure>
+          <figure><img src="assets/panel-glass.png" alt="Glass lower third controls" loading="lazy"><figcaption>Glass controls: tint, frost, opacity, radius, width and speed.</figcaption></figure>
+          <figure><img src="assets/panel-text.png" alt="Text motion preset" loading="lazy"><figcaption>Text Motion preset with duration, stagger, tracking and blur.</figcaption></figure>
+          <figure><img src="assets/panel-tools.png" alt="Composition tools" loading="lazy"><figcaption>Composition tools and library manager.</figcaption></figure>
+          <figure><img src="assets/panel-arabic.png" alt="Arabic right-to-left interface" loading="lazy"><figcaption>Full Arabic right-to-left interface.</figcaption></figure>
+          <figure><img src="assets/panel-search.png" alt="Search results" loading="lazy"><figcaption>Full-text search across the library.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section class="section" id="demo">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Live preview system</p>
+          <h2>Motion, before you apply.</h2>
+          <p>Hover a preview to see the same motion language the presets use. This is the panel preview system running in your browser, not a video or an AE render.</p>
+        </div>
+        <div class="demo-grid" id="demoGrid"></div>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section class="section alt" id="install">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Installation</p>
+          <h2>Installed in a minute.</h2>
+          <p>Per-user installation. No administrator rights, no Adobe account changes, no modifications to KADER or any other extension.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span>01</span><h3>Download the MSI</h3><p>Use the Download Center below. Verify the SHA-256 hash if you want to be certain the file is intact.</p></div>
+          <div class="step"><span>02</span><h3>Run the installer</h3><p>Close After Effects, run the MSI and finish the wizard. The panel is copied to your per-user CEP extensions folder.</p></div>
+          <div class="step"><span>03</span><h3>Open the panel</h3><p>Restart After Effects and open <b>Window → Extensions → NOOR STUDIO</b>. Select a layer and apply a preset. The installer enables PlayerDebugMode for CSXS 9-13; if the menu entry is missing, verify those registry values and restart AE.</p></div>
+        </div>
+
+        <div class="downloads" id="download">
+          <div class="download-card primary">
+            <div class="dc-head"><img src="assets/logo-96.png" alt=""><div><b>NOOR STUDIO 1.0.0</b><span>Windows installer · MSI · per-user</span></div></div>
+            <ul>
+              <li>Full CEP extension and 639-preset library</li>
+              <li>Documentation and uninstall entry</li>
+              <li>No admin rights required</li>
+            </ul>
+            <a class="btn gold wide" href="downloads/NOOR-STUDIO-Setup-1.0.0.msi" download>Download MSI <small>2.75 MB</small></a>
+            <div class="hash"><span>SHA-256</span><code id="msiHash">a4e9b255532987420f2fc07600876b1e1469fdb0e849df33f8b63f226be97d79</code></div>
+          </div>
+          <div class="download-card">
+            <div class="dc-head"><div class="dcicon"><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4zM4 7l3-3h6l2 3"/></svg></div><div><b>Portable package</b><span>ZIP · scripts + extension + docs</span></div></div>
+            <ul>
+              <li>Install with PowerShell</li>
+              <li>Includes detection script</li>
+              <li>Useful for offline machines</li>
+            </ul>
+            <a class="btn ghost wide" href="downloads/NOOR-STUDIO-1.0.0-Portable.zip" download>Download ZIP <small>2.30 MB</small></a>
+            <div class="hash"><span>SHA-256</span><code id="zipHash">51c3deb757b34ed3383e04d72103e361f5f0965e6996339e1df1e997b4632bac</code></div>
+          </div>
+          <div class="download-card">
+            <div class="dc-head"><div class="dcicon"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM15 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></div><div><b>Documentation</b><span>Install, workflows, troubleshooting</span></div></div>
+            <ul>
+              <li>Installation and first launch</li>
+              <li>Every studio and engine explained</li>
+              <li>Full test report and limitations</li>
+            </ul>
+            <a class="btn ghost wide" href="docs/Installation.md">Read documentation</a>
+            <div class="hash"><span>Version</span><code>1.0.0 · build 2026.12</code></div>
+          </div>
+        </div>
+
+        <div class="requirements">
+          <h3>System requirements</h3>
+          <div class="req-grid">
+            <div><b>Host</b><span>Adobe After Effects 2021 (18.0) or newer</span></div>
+            <div><b>OS</b><span>Windows 10 or 11, 64-bit</span></div>
+            <div><b>Runtime</b><span>CEP 9–13 (bundled with AE)</span></div>
+            <div><b>Plugins</b><span>None required. CC effects are optional and detected.</span></div>
+            <div><b>Disk</b><span>About 4 MB for the extension and docs</span></div>
+            <div><b>Resolution</b><span>1080p, 2K, UHD 4K and vertical 1080×1920</span></div>
+          </div>
+          <p class="micro">8K is not claimed as supported. macOS is not claimed as tested; the installer is Windows-only.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUTORIALS -->
+    <section class="section" id="tutorials">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Tutorials</p>
+          <h2>Four workflows to start with.</h2>
+          <p>Written walkthroughs are complete. Video walkthroughs are <b>not published yet</b>: they require an After Effects machine, which was not available for this release.</p>
+        </div>
+        <div class="tutorial-grid">
+          <article class="tutorial">
+            <img src="assets/panel-transitions.png" alt="Transitions panel" loading="lazy">
+            <div class="t-body"><span>Transitions</span><h3>Cut between two shots</h3><ol><li>Put the outgoing and incoming layers in one comp.</li><li>Select both layers.</li><li>Choose a transition and set 0.4–0.8 s.</li><li>Apply, then scrub the playhead.</li></ol><a href="docs/Transitions.md">Full guide →</a></div>
+          </article>
+          <article class="tutorial">
+            <img src="assets/panel-text.png" alt="Text motion panel" loading="lazy">
+            <div class="t-body"><span>Text</span><h3>Build a cinematic title</h3><ol><li>Open Text Motion → Cinematic Titles.</li><li>Pick Epic Title and enter your wording.</li><li>Adjust tracking and duration.</li><li>Apply and edit the text layer.</li></ol><a href="docs/Text-Motion.md">Full guide →</a></div>
+          </article>
+          <article class="tutorial">
+            <img src="assets/panel-glass.png" alt="Glass panel" loading="lazy">
+            <div class="t-body"><span>Glass</span><h3>Create a glass lower third</h3><ol><li>Select the footage behind the panel.</li><li>Open Glass → Luxury Glass Titles.</li><li>Set title, tint, blur, opacity and width.</li><li>Build, then move <code>GLASS - MOVE</code>.</li></ol><a href="docs/Glass-Lower-Thirds.md">Full guide →</a></div>
+          </article>
+          <article class="tutorial">
+            <img src="assets/panel-tools.png" alt="Tools panel" loading="lazy">
+            <div class="t-body"><span>Workflow</span><h3>Grade on an adjustment layer</h3><ol><li>Open Tools → Add adjustment layer.</li><li>Select it.</li><li>Apply a Color Studio look.</li><li>Tune strength and saturation.</li></ol><a href="docs/Effects-and-Color.md">Full guide →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCS -->
+    <section class="section alt" id="docs">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Documentation</p>
+          <h2>Everything written down.</h2>
+          <p>Complete guides ship with the extension. These are the same files, available here for reading before you install.</p>
+        </div>
+        <div class="docs-grid">
+          <a class="doc" href="docs/User-Guide.md"><b>User Guide</b><span>Complete end-to-end manual</span></a>
+          <a class="doc" href="docs/KADER-Feature-Comparison.md"><b>KADER parity matrix</b><span>303-component comparison and gaps</span></a>
+          <a class="doc" href="docs/Installation.md"><b>Installation</b><span>MSI, portable and manual install</span></a>
+          <a class="doc" href="docs/First-Launch.md"><b>First launch</b><span>Connect, apply, preview, favorite</span></a>
+          <a class="doc" href="docs/Transitions.md"><b>Transitions</b><span>96 presets and selection rules</span></a>
+          <a class="doc" href="docs/Text-Motion.md"><b>Text Motion</b><span>Animators, selectors and fonts</span></a>
+          <a class="doc" href="docs/Glass-Lower-Thirds.md"><b>Glass Lower Thirds</b><span>Frost, controls and expressions</span></a>
+          <a class="doc" href="docs/Motion-Graphics.md"><b>Motion Graphics</b><span>Layers, palettes and optional effects</span></a>
+          <a class="doc" href="docs/Effects-and-Color.md"><b>Effects &amp; Color</b><span>Native effect mapping and looks</span></a>
+          <a class="doc" href="docs/Preset-Manager.md"><b>Preset Manager</b><span>Search, favorites, import, export</span></a>
+          <a class="doc" href="docs/Animation-Assistant.md"><b>Animation Assistant</b><span>One-click motion and easing</span></a>
+          <a class="doc" href="docs/Tools-Reference.md"><b>Tools reference</b><span>Every host tool, input and limitation</span></a>
+          <a class="doc" href="docs/Control-Depth-Analysis.md"><b>Control depth</b><span>10,566 parameters vs 1,414 reference slot ids</span></a>
+          <a class="doc" href="docs/Sound-and-AI-Alternatives.md"><b>Sound &amp; AI</b><span>Legal audio and transcript workflows</span></a>
+          <a class="doc" href="docs/Preset-Implementation-Audit.md"><b>Preset audit</b><span>639/639 presets checked for real implementation</span></a>
+          <a class="doc" href="docs/Tool-Verification.md"><b>Tool verification</b><span>24/24 tools through the host dispatch</span></a>
+          <a class="doc" href="docs/CEP-Verification.md"><b>CEP verification</b><span>53/53 manifest, structure and installer checks</span></a>
+          <a class="doc" href="docs/Final-Release-Comparison.md"><b>Final comparison</b><span>All 303 components and all 639 presets</span></a>
+          <a class="doc" href="docs/Composition-Tools.md"><b>Composition Tools</b><span>24 tools including 6 layer tools, safe zones, ramps, captions, charts, diagnostics</span></a>
+          <a class="doc" href="docs/Supported-Versions.md"><b>Supported versions</b><span>AE, Windows, resolutions, frame rates</span></a>
+          <a class="doc" href="docs/Troubleshooting.md"><b>Troubleshooting</b><span>Panel missing, host errors, missing effects</span></a>
+          <a class="doc" href="docs/Uninstall.md"><b>Uninstall</b><span>Clean removal and your projects</span></a>
+          <a class="doc" href="docs/Test-Report.md"><b>Test report</b><span>Executed tests, unexecuted tests, limitations</span></a>
+          <a class="doc" href="docs/Legal-and-Provenance.md"><b>Legal &amp; provenance</b><span>KADER reference, licence, free policy</span></a>
+          <a class="doc" href="docs/Library-Reference.md"><b>Library reference</b><span>Counts, pack layout, preset schema</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Straight answers.</h2>
+        </div>
+        <details><summary>Is NOOR STUDIO really free?</summary><p>Yes. There is no subscription, activation, trial timer, watermark, paid feature lock or hidden payment requirement. The licence allows free personal and commercial use.</p></details>
+        <details><summary>Does it work without After Effects?</summary><p>No. NOOR STUDIO is an After Effects CEP extension. It does not edit video on its own and it cannot modify an AE project from a browser.</p></details>
+        <details><summary>Which After Effects versions are supported?</summary><p>The manifest declares After Effects 2021 (18.0) and newer. That is a declared range; in-app verification is still pending for this release. See the test report.</p></details>
+        <details><summary>Do I need to install plugins?</summary><p>No. The presets use native After Effects effects. A few optional presets use Cycore effects that ship with most AE installations. The built-in Diagnostics tool lists what is available and what is missing.</p></details>
+        <details><summary>Is this a rebuilt KADER AE?</summary><p>No. NOOR STUDIO is an independent implementation. The KADER AE package was inspected as a functional reference only. No KADER code, artwork, preset JSON or text is redistributed. See <a href="docs/Legal-and-Provenance.md">Legal &amp; provenance</a>.</p></details>
+        <details><summary>Why does the installer enable PlayerDebugMode?</summary><p>CEP only loads unsigned extensions when PlayerDebugMode is enabled. The MSI sets it for CSXS 9–13 and intentionally leaves it on uninstall, because other unsigned extensions may depend on it.</p></details>
+        <details><summary>Are the previews real renders?</summary><p>No. The panel previews are procedural CSS previews that communicate the motion language. The editable AE result is produced only inside After Effects.</p></details>
+        <details><summary>Can I sell work made with NOOR STUDIO?</summary><p>Yes. Presets are tools; the projects you create are yours. You may not resell or rebrand the extension itself.</p></details>
+      </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="section alt" id="support">
+      <div class="wrap support-grid">
+        <div>
+          <p class="eyebrow">Support</p>
+          <h2>When something does not work.</h2>
+          <p>Start with the troubleshooting guide. It covers the missing panel, host connection errors, selection requirements, missing optional effects and the glass frost fallback.</p>
+          <div class="hero-cta">
+            <a class="btn ghost" href="docs/Troubleshooting.md">Troubleshooting guide</a>
+            <a class="btn ghost" href="docs/Test-Report.md">Known limitations</a>
+          </div>
+        </div>
+        <div class="support-card">
+          <h3>Before you report an issue</h3>
+          <ul>
+            <li>After Effects version and Windows version</li>
+            <li>Preset id (Copy ID in the detail sheet)</li>
+            <li>The exact warning shown in the panel</li>
+            <li>Diagnostics output from Tools</li>
+          </ul>
+          <p class="micro">Support is handled through the release channel. No email address is published until a monitored inbox is configured; the Diagnostics output above is the fastest way to resolve an issue.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELEASE NOTES -->
+    <section class="section" id="release-notes">
+      <div class="wrap narrow">
+        <div class="section-head">
+          <p class="eyebrow">Release notes</p>
+          <h2>Version 1.0.0</h2>
+          <p>Initial release · build 2026.12</p>
+        </div>
+        <div class="release">
+          <h3>Added</h3>
+          <ul>
+            <li>639 presets in 135 packs across 7 engines.</li>
+            <li>96 transitions in 23 categories.</li>
+            <li>210 text presets in 24 categories.</li>
+            <li>89 glass presets in 18 categories.</li>
+            <li>174 motion graphics, 46 effects, 12 color looks, 12 animation actions.</li>
+            <li>Bilingual English/Arabic panel with right-to-left layout.</li>
+            <li>Favorites, recents, per-preset parameters, import and export.</li>
+            <li>18 added composition/finishing tools (24 total with layer tools), transcript caption/editing tools, camera-log conversion and native-effect diagnostics.</li>
+            <li>Per-user MSI installer and portable PowerShell package.</li>
+          </ul>
+          <h3>Known limitations</h3>
+          <ul>
+            <li>In-app After Effects verification is pending; the CEP panel was not launch-tested. After Effects 2023 was present during validation, but the panel was not opened or restarted.</li>
+            <li>Video tutorials and in-app screenshots are not yet published for the same reason.</li>
+            <li>Some optional presets use Cycore effects when available; missing effects are reported rather than silently failing.</li>
+            <li>8K is not claimed. macOS is not claimed as tested.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final">
+      <div class="wrap final-inner">
+        <img src="assets/logo-96.png" alt="">
+        <div>
+          <h2>Motion design, without leaving the timeline.</h2>
+          <p>639 editable presets. One free panel. A NOOR AI product.</p>
+        </div>
+        <a class="btn gold" href="downloads/NOOR-STUDIO-Setup-1.0.0.msi" download>Download NOOR STUDIO</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <div>
+        <a class="brand small" href="#top"><img src="assets/logo-96.png" alt=""><span>NOOR <em>STUDIO</em></span></a>
+        <p>Professional motion design inside Adobe After Effects.<br>A product of <b>NOOR AI</b>.</p>
+      </div>
+      <div><b>Product</b><a href="#about">About</a>
+        <a href="#overview">Overview</a><a href="#features">Features</a><a href="#library">Library</a><a href="#download">Download</a></div>
+      <div><b>Resources</b><a href="#install">Installation</a><a href="#tutorials">Tutorials</a><a href="#docs">Documentation</a><a href="#faq">FAQ</a></div>
+      <div><b>Legal</b><a href="docs/Legal-and-Provenance.md">Provenance</a><a href="docs/Test-Report.md">Test report</a><a href="docs/Uninstall.md">Uninstall</a><a href="#support">Support</a></div>
+    </div>
+    <div class="wrap foot-bottom">
+      <span>© 2026 NOOR AI. NOOR STUDIO is freeware. Adobe and After Effects are trademarks of Adobe Inc. This product is not affiliated with or endorsed by Adobe.</span>
+      <span>v1.0.0 · Windows · 639 presets</span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden><button aria-label="Close">×</button><img alt=""></div>
+  <script src="site.js"></script>
+</body>
+</html>
